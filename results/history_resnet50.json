@@ -1,0 +1,58 @@
+{
+  "arch": "resnet50",
+  "device": "cuda",
+  "epochs": 6,
+  "best_val_acc": 0.99903,
+  "total_train_sec": 619.01,
+  "checkpoint": "models\\resnet50_best.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.31715,
+      "train_acc": 0.71483,
+      "val_loss": 0.92632,
+      "val_acc": 0.84243,
+      "epoch_sec": 89.05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.83376,
+      "train_acc": 0.85475,
+      "val_loss": 0.74572,
+      "val_acc": 0.89022,
+      "epoch_sec": 64.55
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.50495,
+      "train_acc": 0.95202,
+      "val_loss": 0.40929,
+      "val_acc": 0.98386,
+      "epoch_sec": 116.79
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.40007,
+      "train_acc": 0.98255,
+      "val_loss": 0.35593,
+      "val_acc": 0.99548,
+      "epoch_sec": 116.1
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.36688,
+      "train_acc": 0.99204,
+      "val_loss": 0.34612,
+      "val_acc": 0.99387,
+      "epoch_sec": 115.87
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3492,
+      "train_acc": 0.99578,
+      "val_loss": 0.33113,
+      "val_acc": 0.99903,
+      "epoch_sec": 115.88
+    }
+  ]
+}

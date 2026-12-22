@@ -1,0 +1,21 @@
+Class                                            Precision    Recall  F1-Score   Support
+----------------------------------------------------------------------------------------
+Pepper__bell___Bacterial_spot                       0.9680    0.8067    0.8800       150
+Pepper__bell___healthy                              0.9515    0.9730    0.9621       222
+Potato___Early_blight                               0.9783    0.9000    0.9375       150
+Potato___Late_blight                                0.8947    0.7933    0.8410       150
+Potato___healthy                                    0.0000    0.0000    0.0000        23
+Tomato_Bacterial_spot                               0.9709    0.9404    0.9554       319
+Tomato_Early_blight                                 0.9394    0.6200    0.7470       150
+Tomato_Late_blight                                  0.8197    0.8741    0.8460       286
+Tomato_Leaf_Mold                                    0.8919    0.9231    0.9072       143
+Tomato_Septoria_leaf_spot                           0.8477    0.9624    0.9014       266
+Tomato_Spider_mites_Two_spotted_spider_mite         0.7680    0.9761    0.8596       251
+Tomato__Target_Spot                                 0.8485    0.7962    0.8215       211
+Tomato__Tomato_YellowLeaf__Curl_Virus               0.9598    0.9917    0.9755       481
+Tomato__Tomato_mosaic_virus                         0.8730    0.9821    0.9244        56
+Tomato_healthy                                      0.9957    0.9749    0.9852       239
+----------------------------------------------------------------------------------------
+accuracy                                                                0.9041      3097
+macro avg                                           0.8471    0.8343    0.8363      3097
+weighted avg                                        0.9027    0.9041    0.8996      3097

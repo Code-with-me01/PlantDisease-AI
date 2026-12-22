@@ -1,0 +1,58 @@
+{
+  "arch": "efficientnet_b0",
+  "device": "cuda",
+  "epochs": 6,
+  "best_val_acc": 0.99774,
+  "total_train_sec": 442.36,
+  "checkpoint": "models\\efficientnet_b0_best.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.15258,
+      "train_acc": 0.74564,
+      "val_loss": 0.72589,
+      "val_acc": 0.88666,
+      "epoch_sec": 69.97
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.80608,
+      "train_acc": 0.84741,
+      "val_loss": 0.66504,
+      "val_acc": 0.90249,
+      "epoch_sec": 54.52
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.53398,
+      "train_acc": 0.94538,
+      "val_loss": 0.39611,
+      "val_acc": 0.98741,
+      "epoch_sec": 99.71
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.41016,
+      "train_acc": 0.98269,
+      "val_loss": 0.36648,
+      "val_acc": 0.99128,
+      "epoch_sec": 74.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.37705,
+      "train_acc": 0.99065,
+      "val_loss": 0.34788,
+      "val_acc": 0.9958,
+      "epoch_sec": 72.18
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.35948,
+      "train_acc": 0.99543,
+      "val_loss": 0.34319,
+      "val_acc": 0.99774,
+      "epoch_sec": 71.56
+    }
+  ]
+}

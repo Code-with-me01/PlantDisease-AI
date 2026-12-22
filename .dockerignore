@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+data/raw/
+notebooks/.ipynb_checkpoints/
+*.log
